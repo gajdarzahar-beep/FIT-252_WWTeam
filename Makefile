@@ -20,3 +20,9 @@ test_stack: test_stack.c stack.c
 
 test: all
 	./test_quadratic && ./test_integral && ./test_list && ./test_stack
+
+format:
+	clang-format -i *.c *.h
+
+check-format:
+	clang-format --dry-run --Werror *.c *.h
